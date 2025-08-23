@@ -1,5 +1,5 @@
 using TuberTreats.Models;
-
+using TuberTreats.Models.DTOs;
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -33,12 +33,7 @@ new TuberOrder
                 TuberDriverId = 2,
                 OrderPlacedOnDate = DateTime.Now.AddHours(-5),
                 DeliveredOnDate = DateTime.Now.AddHours(-3),
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[0],
-                //     toppings[1],
-                //     toppings[3]
-                // }
+               Toppings = new List<Topping>()
             },
             new TuberOrder
             {
@@ -47,11 +42,7 @@ new TuberOrder
                 TuberDriverId = 4,
                 OrderPlacedOnDate = DateTime.Now.AddHours(-8),
                 DeliveredOnDate = DateTime.Now.AddHours(-6),
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[2],
-                //     toppings[4]
-                // }
+              Toppings = new List<Topping>()
             },
             new TuberOrder
             {
@@ -60,12 +51,7 @@ new TuberOrder
                 TuberDriverId = 1,
                 OrderPlacedOnDate = DateTime.Now.AddDays(-1),
                 DeliveredOnDate = DateTime.Now.AddDays(-1).AddHours(2),
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[5],
-                //     toppings[3],
-                //     toppings[6]
-                // }
+               Toppings = new List<Topping>()
             },
             new TuberOrder
             {
@@ -74,11 +60,7 @@ new TuberOrder
                 TuberDriverId = 3,
                 OrderPlacedOnDate = DateTime.Now.AddHours(-2),
                 DeliveredOnDate = DateTime.Now,
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[7],
-                //     toppings[8]
-                // }
+              Toppings = new List<Topping>()
             },
 
 new TuberOrder
@@ -88,12 +70,7 @@ new TuberOrder
                 TuberDriverId = 5,
                 OrderPlacedOnDate = DateTime.Now.AddDays(-2),
                 DeliveredOnDate = DateTime.Now.AddDays(-2).AddHours(3),
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[9],
-                //     toppings[0],
-                //     toppings[1]
-                // }
+                Toppings = new List<Topping>()
             },
             new TuberOrder
             {
@@ -102,12 +79,7 @@ new TuberOrder
                 TuberDriverId = 5,
                 OrderPlacedOnDate = DateTime.Now.AddDays(-2),
                 DeliveredOnDate = DateTime.Now.AddDays(-2).AddHours(3),
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[2],
-                //     toppings[0],
-                //     toppings[1]
-                // }
+                Toppings = new List<Topping>()
             },
             new TuberOrder
             {
@@ -116,12 +88,7 @@ new TuberOrder
                 TuberDriverId = 3,
                 OrderPlacedOnDate = DateTime.Now.AddDays(-2),
                 DeliveredOnDate = DateTime.Now.AddDays(-2).AddHours(3),
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[9],
-                //     toppings[5],
-                //     toppings[1]
-                // }
+                Toppings = new List<Topping>()
             },
             new TuberOrder
             {
@@ -130,12 +97,7 @@ new TuberOrder
                 TuberDriverId = 5,
                 OrderPlacedOnDate = DateTime.Now.AddDays(-2),
                 DeliveredOnDate = DateTime.Now.AddDays(-2).AddHours(3),
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[9],
-                //     toppings[0],
-                //     toppings[2]
-                // }
+               Toppings = new List<Topping>()
             },
                   new TuberOrder
             {
@@ -144,12 +106,7 @@ new TuberOrder
                 TuberDriverId = 1,
                 OrderPlacedOnDate = DateTime.Now.AddDays(-2),
                 DeliveredOnDate = DateTime.Now.AddDays(-2).AddHours(3),
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[8],
-                //     toppings[0],
-                //     toppings[2]
-                // }
+               Toppings = new List<Topping>()
             },
                   new TuberOrder
             {
@@ -158,12 +115,7 @@ new TuberOrder
                 TuberDriverId = 5,
                 OrderPlacedOnDate = DateTime.Now.AddDays(-2),
                 DeliveredOnDate = DateTime.Now.AddDays(-2).AddHours(3),
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[9],
-                //     toppings[1],
-                //     toppings[2]
-                // }
+                Toppings = new List<Topping>()
             },
                   new TuberOrder
             {
@@ -172,12 +124,7 @@ new TuberOrder
                 TuberDriverId = 5,
                 OrderPlacedOnDate = DateTime.Now.AddDays(-2),
                 DeliveredOnDate = DateTime.Now.AddDays(-2).AddHours(3),
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[9],
-                //     toppings[0],
-                //     toppings[2]
-                // }
+                Toppings = new List<Topping>()
             },
                   new TuberOrder
             {
@@ -186,12 +133,7 @@ new TuberOrder
                 TuberDriverId = 5,
                 OrderPlacedOnDate = DateTime.Now.AddDays(-2),
                 DeliveredOnDate = DateTime.Now.AddDays(-2).AddHours(3),
-                // Toppings = new List<Topping>
-                // {
-                //     toppings[9],
-                //     toppings[0],
-                //     toppings[2]
-                // }
+                Toppings = new List<Topping>()
             },
 };
 
@@ -440,7 +382,7 @@ new TuberDriver
             {
                 Id = 1,
                 Name = "Sam Wheeler",
-                TuberOrders = new List<TuberOrder>
+                TuberDeliveries = new List<TuberOrder>
                 {
                     orders.First(o => o.Id == 3),
                     orders.First(o => o.Id == 7),
@@ -451,7 +393,7 @@ new TuberDriver
             {
                 Id = 2,
                 Name = "Nina Lopez",
-                TuberOrders = new List<TuberOrder>
+                TuberDeliveries = new List<TuberOrder>
                 {
                     orders.First(o => o.Id == 1),
                     orders.First(o => o.Id == 6),
@@ -462,7 +404,7 @@ new TuberDriver
             {
                 Id = 3,
                 Name = "Marcus Green",
-                TuberOrders = new List<TuberOrder>
+                TuberDeliveries = new List<TuberOrder>
                 {
                     orders.First(o => o.Id == 4),
                     orders.First(o => o.Id == 9)
@@ -472,7 +414,7 @@ new TuberDriver
             {
                 Id = 4,
                 Name = "Olivia Chen",
-                TuberOrders = new List<TuberOrder>
+                TuberDeliveries = new List<TuberOrder>
                 {
                     orders.First(o => o.Id == 2),
                     orders.First(o => o.Id == 8)
@@ -482,7 +424,7 @@ new TuberDriver
             {
                 Id = 5,
                 Name = "Leo Carter",
-                TuberOrders = new List<TuberOrder>
+                TuberDeliveries = new List<TuberOrder>
                 {
                     orders.First(o => o.Id == 5),
                     orders.First(o => o.Id == 10)
@@ -494,9 +436,10 @@ new TuberDriver
 foreach (var order in orders)
 {
     order.Toppings = tuberToppings
-        .Where(tt => tt.TuberOrderId == order.Id) 
-        .Select(tt => toppings.First(t => t.Id == tt.ToppingId)) 
-        .ToList();
+    .Where(tt => tt.TuberOrderId == order.Id) 
+    .Select(tt => toppings.First(t => t.Id == tt.ToppingId))
+    .ToList()!;
+
 }
 
 // Add services to the container.
@@ -526,145 +469,188 @@ app.UseAuthorization();
 //add endpoints here
 
 
-//orders
-app.MapGet("/orders", () =>
+
+// Orders
+app.MapGet("/tuberorders", () =>
 {
     return orders;
-
 });
 
-app.MapGet("/orders/{id}", (int id) =>
+app.MapGet("/tuberorders/{id}", (int id) =>
 {
-    return orders.Where(o => o.Id == id);
-});
-
-app.MapPost("/newOrder", (TuberOrder order) =>
-{
-    order.Id = orders.Max(o => o.Id) + 1;
-    orders.Add(order);
-    return Results.Created($"/newOrder/{order.Id}", new TuberOrder
-    {
-        Id = order.Id,
-        OrderPlacedOnDate = DateTime.Today,
-        CustomerId = order.CustomerId,
-        TuberDriverId = order.TuberDriverId,
-        DeliveredOnDate = DateTime.Today,
-        Toppings = order.Toppings
-    });
-});
-
-app.MapPut("/orderdriver/{id}", (int id, TuberOrder newDriver) =>
-{
-    TuberOrder orderToUpdate = orders.FirstOrDefault(o => o.Id == id);
-
-    orderToUpdate.Id = newDriver.Id;
-    orderToUpdate.OrderPlacedOnDate = newDriver.OrderPlacedOnDate;
-    orderToUpdate.CustomerId = newDriver.CustomerId;
-    orderToUpdate.TuberDriverId = newDriver.TuberDriverId;
-    orderToUpdate.DeliveredOnDate = newDriver.DeliveredOnDate;
-    orderToUpdate.Toppings = newDriver.Toppings;
-
-});
-
-app.MapPost("/ordercomplete/{id}", (int id) =>
-{
-    TuberOrder orderToComplete = orders.FirstOrDefault(o => o.Id == id);
-    orderToComplete.DeliveredOnDate = DateTime.Today;
-});
-
-
-
-//toppings
-app.MapGet("/toppings", () =>
-{
-    return toppings;
-});
-app.MapGet("/toppings/{id}", (int id) =>
-{
-   return toppings.Where(t => t.Id == id);
-});
-
-
-//tubertoppings
-app.MapGet("/tubertoppings", () =>
-{
-    return tuberToppings;
-});
-
-app.MapPost("/tubertopping/", (TuberTopping topping) =>
-{
-
-    topping.Id = tuberToppings.Max(t => t.Id) + 1;
-    tuberToppings.Add(topping);
-    return Results.Created($"/tubertopping/{topping.Id}", new TuberTopping
-    {
-        Id = topping.Id,
-        TuberOrderId = topping.TuberOrderId,
-        ToppingId = topping.ToppingId
-    });
-});
-
-app.MapDelete("/orders/{orderId}/topping/{toppingId}", (int orderId, int toppingId) =>
-{
-    var order = orders.FirstOrDefault(o => o.Id == orderId);
-    var topping = toppings.FirstOrDefault(t => t.Id == toppingId);
-
-    order.Toppings.Remove(topping);
-
-  
-var tuberToppingLink = tuberToppings.FirstOrDefault(tt => tt.TuberOrderId == orderId && tt.ToppingId == toppingId);
-    if (tuberToppingLink != null)
-    {
-        tuberToppings.Remove(tuberToppingLink);
-    }
+    var order = orders.FirstOrDefault(o => o.Id == id);
+    if (order == null) return Results.NotFound();
 
     return Results.Ok(order);
+});
 
+app.MapPost("/tuberorders", (TuberOrder order) =>
+{
+    order.Id = orders.Max(o => o.Id) + 1;
+    order.OrderPlacedOnDate = DateTime.Now;
+    order.Toppings ??= new List<Topping>();
+    orders.Add(order);
+    return Results.Created($"/tuberorders/{order.Id}", order);
+});
+
+app.MapPut("/tuberorders/{id}", (int id, TuberOrder updatedOrder) =>
+{
+    var order = orders.FirstOrDefault(o => o.Id == id);
+    if (order == null) return Results.NotFound();
+
+    order.CustomerId = updatedOrder.CustomerId;
+    order.TuberDriverId = updatedOrder.TuberDriverId;
+    order.OrderPlacedOnDate = updatedOrder.OrderPlacedOnDate;
+    order.DeliveredOnDate = updatedOrder.DeliveredOnDate;
+    order.Toppings = updatedOrder.Toppings ?? new List<Topping>();
+
+    return Results.Ok(order);
+});
+
+app.MapPost("/tuberorders/{id}/complete", (int id) =>
+{
+    var order = orders.FirstOrDefault(o => o.Id == id);
+    if (order == null) return Results.NotFound();
+
+    order.DeliveredOnDate = DateTime.Now;
+    return Results.Ok(order);
+});
+
+// Toppings
+app.MapGet("/toppings", () =>
+{
+    return Results.Ok(toppings);
+});
+
+app.MapGet("/toppings/{id}", (int id) =>
+{
+    var topping = toppings.FirstOrDefault(t => t.Id == id);
+    if (topping == null) return Results.NotFound();
+    return Results.Ok(topping);
+});
+
+// TuberToppings
+app.MapGet("/tubertoppings", () =>
+{
+    return Results.Ok(tuberToppings);
+});
+app.MapGet("/tubertoppings/{id}", (int id) =>
+{
+    TuberTopping orderToppings = tuberToppings.FirstOrDefault(tt => tt.Id == id);
+    return Results.Ok(orderToppings);
+});
+
+app.MapPost("/tubertoppings", (TuberTopping tt) =>
+{
+    tt.Id = (tuberToppings.Max(t => (int?)t.Id) ?? 0) + 1;
+    tuberToppings.Add(tt);
+
+   
+    var order = orders.FirstOrDefault(o => o.Id == tt.TuberOrderId);
+    var topping = toppings.FirstOrDefault(t => t.Id == tt.ToppingId);
+    if (order != null && topping != null)
+    {
+        order.Toppings.Add(topping);
+    }
+
+    return Results.Created($"/tubertoppings/{tt.Id}", tt);
+});
+
+app.MapDelete("/tubertoppings/{id}", (int id) =>
+{
+    var tt = tuberToppings.FirstOrDefault(t => t.Id == id);
+    if (tt == null) return Results.NotFound();
+
+   
+    var order = orders.FirstOrDefault(o => o.Id == tt.TuberOrderId);
+    var topping = toppings.FirstOrDefault(t => t.Id == tt.ToppingId);
+    if (order != null && topping != null)
+    {
+        order.Toppings.Remove(topping);
+    }
+
+    tuberToppings.Remove(tt);
+    return Results.Ok(tt);
 });
 
 
-
-
-//customers
+// Customers
 app.MapGet("/customers", () =>
 {
-    return customers;
+    foreach (var customer in customers)
+        customer.TuberOrders ??= new List<TuberOrder>();
+    return Results.Ok(customers);
 });
 
 app.MapGet("/customers/{id}", (int id) =>
 {
-    return customers.Where(c => c.Id == id);
-});
-
-app.MapPost("/newcustomer", (Customer newCustomer) =>
-{
-    newCustomer.Id = customers.Max(m => m.Id) + 1;
-    return Results.Created($"/newCustomer/{newCustomer.Id}", new Customer
+    Customer customer = customers.FirstOrDefault(c => c.Id == id);
+    List<TuberOrder> customerOrder = orders.Where(o => o.CustomerId == id).ToList();
+    return Results.Ok(new CustomerDTO
     {
-        Name = newCustomer.Name,
-        Address = newCustomer.Address,
-        TuberOrders = newCustomer.TuberOrders,
+        Name = customer.Name,
+        Address = customer.Address,
+        TuberOrders = customerOrder.Select(c => new OrderDTO
+        {
+            Id = c.Id,
+            CustomerId = c.CustomerId,
+            TuberDriverId = c.TuberDriverId,
+            OrderPlacedOnDate = c.OrderPlacedOnDate,
+            DeliveredOnDate = c.DeliveredOnDate,
+            Toppings = c.Toppings
+        }).ToList()
     });
+}); 
+
+app.MapPost("/customers", (Customer customer) =>
+{
+    customer.Id = customers.Max(c => c.Id) + 1;
+    customer.TuberOrders ??= new List<TuberOrder>();
+    customers.Add(customer);
+    return Results.Created($"/customers/{customer.Id}", customer);
 });
 
-app.MapDelete("/rmvCustomer", (int id) =>
+
+app.MapDelete("/customers/{id}", (int id) =>
 {
     var customer = customers.FirstOrDefault(c => c.Id == id);
-    customers.Remove(customer);
-
+    if (customer != null) customers.Remove(customer);
+    return Results.Ok(customer);
 });
 
-//drivers
+// Drivers
 app.MapGet("/tuberdrivers", () =>
 {
-    return drivers;
+    return Results.Ok(drivers);
+     
 });
-
 
 app.MapGet("/tuberdrivers/{id}", (int id) =>
 {
-    return drivers.Where(d => d.Id == id);
+    var driver = drivers.FirstOrDefault(d => d.Id == id);
+    if (driver == null) return Results.NotFound();
+
+    var dto = new DriverDTO
+    {
+        Id = driver.Id,
+        Name = driver.Name,
+        TuberDeliveries = orders
+            .Where(o => o.TuberDriverId == driver.Id)
+            .Select(o => new OrderDTO
+            {
+                Id = o.Id,
+                CustomerId = o.CustomerId,
+                TuberDriverId = o.TuberDriverId,
+                OrderPlacedOnDate = o.OrderPlacedOnDate,
+                DeliveredOnDate = o.DeliveredOnDate,
+                Toppings = o.Toppings.ToList() ?? new List<Topping>()
+            }).ToList()
+    };
+
+    return Results.Ok(dto);
 });
+
+
 
 app.Run();
 //don't touch or move this!
